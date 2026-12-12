@@ -25,8 +25,7 @@ ai-exam-assistant/
 ├── app.py                  entry point and navigation
 ├── requirements.txt
 ├── .env.example            copy to .env and add your key
-├── .streamlit/config.toml  theme and upload limit (50 MB)
-├── assets/logo.svg
+├── .streamlit/config.toml  light and dark themes (purple and pink), upload limit (50 MB)
 ├── core/                   logic, no interface code except secrets lookup
 │   ├── config.py           settings
 │   ├── database.py         SQLite
@@ -81,8 +80,12 @@ ai-exam-assistant/
 | `GEMINI_FALLBACK_MODEL` | `gemini-3.5-flash-lite` | Used if the main model is busy or unavailable |
 | `GEMINI_EMBEDDING_MODEL` | `gemini-embedding-2` | Embeddings. After changing it, upload your PDFs again |
 | `APP_PASSWORD` | empty | Password screen, for deployed copies |
+| `APP_NAME` | `ExamPrep AI` | Name shown next to the logo |
+| `UNIVERSITY_NAME` | empty | Your university, shown above the dashboard title |
 
 Google changes model names and free-tier limits from time to time. Check https://ai.google.dev/gemini-api/docs/models if a model stops working.
+
+**Appearance.** Colours are set in `.streamlit/config.toml` (`[theme.light]` and `[theme.dark]`). Viewers can switch themes from the menu at the top right (Settings); by default the app follows the computer's light or dark setting.
 
 ## 5. Testing
 

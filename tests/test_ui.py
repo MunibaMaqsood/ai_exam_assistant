@@ -62,3 +62,20 @@ def test_quiz_is_scored(pdf_bytes):
     assert not at.exception and not at.error
     assert at.session_state["quiz_results"][1] == 6.0  # 5 MCQs + two half marks
     assert database.stats()["average"] is not None
+
+
+def test_dashboard_shows_custom_name_and_university(monkeypatch):
+    monkeypatch.setenv("UNIVERSITY_NAME", "Test University")
+    monkeypatch.setenv("APP_NAME", "StudyBuddy")
+    at = AppTest.from_file(APP, default_timeout=30).run()
+    assert not at.exception
+    assert any("Test University" in m.value for m in at.markdown)
+
+
+def test_logo_escapes_the_name():
+    import base64
+
+    from views import common
+    uri = common.logo_uri("<script>x</script>", dark=True)
+    svg = base64.b64decode(uri.split(",", 1)[1]).decode()
+    assert "<script>" not in svg and "&lt;script&gt;" in svg

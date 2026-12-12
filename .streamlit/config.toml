@@ -1,9 +1,16 @@
-[theme]
-base = "light"
-primaryColor = "#3949AB"
-backgroundColor = "#F7F8FC"
-secondaryBackgroundColor = "#ECEEF8"
-textColor = "#1C2033"
+# Light and dark themes. Streamlit lets the viewer switch in the menu (top right > Settings),
+# and follows the computer's own setting by default.
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#FCFAFF"
+secondaryBackgroundColor = "#F3EBFE"
+textColor = "#241A35"
+
+[theme.dark]
+primaryColor = "#B794F6"
+backgroundColor = "#14101D"
+secondaryBackgroundColor = "#211A31"
+textColor = "#F4EEFF"
 
 [server]
 maxUploadSize = 50

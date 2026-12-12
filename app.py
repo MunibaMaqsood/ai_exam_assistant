@@ -25,7 +25,7 @@ def check_password() -> bool:
 
 
 if check_password():
-    st.logo(str(config.ROOT / "assets" / "logo.svg"), size="large")
+    st.logo(common.logo_uri(config.app_name(), common.is_dark()), size="large")
     navigation = st.navigation(pages.PAGES)
     common.document_selector()
     if not config.api_key():

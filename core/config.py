@@ -42,6 +42,14 @@ def embedding_model() -> str:
     return get("GEMINI_EMBEDDING_MODEL", "gemini-embedding-2")
 
 
+def app_name() -> str:
+    return get("APP_NAME", "ExamPrep AI").strip()[:30] or "ExamPrep AI"
+
+
+def university() -> str:
+    return get("UNIVERSITY_NAME").strip()[:80]
+
+
 def db_path() -> Path:
     path = Path(get("DB_PATH", str(ROOT / "data" / "exam_assistant.db")))
     path.parent.mkdir(parents=True, exist_ok=True)
