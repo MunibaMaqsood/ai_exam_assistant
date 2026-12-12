@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48">
+  <rect width="48" height="48" rx="12" fill="#3949AB"/>
+  <path d="M24 12 42 20 24 28 6 20Z" fill="#fff"/>
+  <path d="M14 26v7c6 5 14 5 20 0v-7l-10 4.5Z" fill="#C5CAE9"/>
+  <path d="M40 22v10" stroke="#FFCA28" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="60" y="31" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3949AB">ExamPrep AI</text>
+</svg>
