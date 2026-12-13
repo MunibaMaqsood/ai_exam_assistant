@@ -24,7 +24,8 @@ def click(at, label):
 
 def test_whole_app_starts():
     at = AppTest.from_file(APP, default_timeout=30).run()
-    assert not at.exception and len(at.metric) == 4
+    assert not at.exception
+    assert any("Documents" in m.value for m in at.markdown)
 
 
 def test_every_screen_renders_with_a_document(pdf_bytes):

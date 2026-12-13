@@ -1,16 +1,17 @@
-# Light and dark themes. Streamlit lets the viewer switch in the menu (top right > Settings),
-# and follows the computer's own setting by default.
-[theme.light]
-primaryColor = "#7C3AED"
-backgroundColor = "#FCFAFF"
-secondaryBackgroundColor = "#F3EBFE"
-textColor = "#241A35"
-
+# Purple and pink, in dark and light versions.
+# Viewers can switch from the menu at the top right (Settings); by default the app
+# follows the computer's own light or dark setting.
 [theme.dark]
 primaryColor = "#B794F6"
 backgroundColor = "#14101D"
 secondaryBackgroundColor = "#211A31"
 textColor = "#F4EEFF"
+
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#FCFAFF"
+secondaryBackgroundColor = "#F3EBFE"
+textColor = "#241A35"
 
 [server]
 maxUploadSize = 50
